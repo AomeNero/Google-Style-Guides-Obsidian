@@ -134,5 +134,5 @@ Predicate<String> alwaysTrue = _ -> true;
 
 ---
 
-**上一章**: [[04-formatting]]
-**下一章**: [[06-programming-practices]]
+**上一章**: [[04-formatting格式化]]
+**下一章**: [[06-programming-practices编程实践]]

@@ -70,5 +70,5 @@ public int method(String p1) { ... }
 
 ---
 
-**上一章**: [[06-programming-practices]]
-**返回**: [[00-navigation]]
+**上一章**: [[06-programming-practices编程实践]]
+**返回**: [[00-navigation目录]]

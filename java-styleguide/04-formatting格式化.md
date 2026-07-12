@@ -497,5 +497,5 @@ transitive static
 
 ---
 
-**上一章**: [[03-source-file-structure]]
-**下一章**: [[05-naming]]
+**上一章**: [[03-source-file-structure源文件结构]]
+**下一章**: [[05-naming命名规范]]

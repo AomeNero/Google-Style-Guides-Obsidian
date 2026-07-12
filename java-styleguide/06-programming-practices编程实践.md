@@ -45,5 +45,5 @@ somethingThatYieldsAFoo().aStaticMethod(); // very bad
 
 ---
 
-**上一章**: [[05-naming]]
-**下一章**: [[07-javadoc]]
+**上一章**: [[05-naming命名规范]]
+**下一章**: [[07-javadoc文档注释]]

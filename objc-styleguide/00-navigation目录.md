@@ -18,14 +18,14 @@ tags: [Google, Style Guide, Objective-C, Navigation]
 
 | 文件 | 章节 | 描述 |
 |------|------|------|
-| [[01-principles]] | 原则 | 核心设计原则 |
-| [[02-example]] | 示例 | 风格、间距、命名等示例代码 |
-| [[03-naming]] | 命名 | 文件名、类名、方法名、变量名等命名规范 |
-| [[04-types-and-declarations]] | 类型与声明 | 方法声明、局部变量、静态变量、整数类型等 |
-| [[05-comments]] | 注释 | 文件注释、声明注释、实现注释、符号消歧 |
-| [[06-c-language-features]] | C 语言特性 | 宏、非标准扩展 |
-| [[07-cocoa-and-objective-c-features]] | Cocoa 和 Objective-C 特性 | 初始化器、属性、nil 检查、BOOL 陷阱等 |
-| [[08-cocoa-patterns]] | Cocoa 模式 | 委托模式 |
-| [[09-objective-cpp]] | Objective-C++ | 混合语言编程风格 |
-| [[10-spacing-and-formatting]] | 空格与格式 | 缩进、行长度、条件语句、表达式等格式化规则 |
-| [[11-style-exceptions]] | 风格例外 | NOLINT 标记与风格豁免 |
+| [[01-principles原则]] | 原则 | 核心设计原则 |
+| [[02-example示例]] | 示例 | 风格、间距、命名等示例代码 |
+| [[03-naming命名]] | 命名 | 文件名、类名、方法名、变量名等命名规范 |
+| [[04-types-and-declarations类型与声明]] | 类型与声明 | 方法声明、局部变量、静态变量、整数类型等 |
+| [[05-comments注释]] | 注释 | 文件注释、声明注释、实现注释、符号消歧 |
+| [[06-c-language-features-C语言特性]] | C 语言特性 | 宏、非标准扩展 |
+| [[07-cocoa-and-objective-c-features-Cocoa特性]] | Cocoa 和 Objective-C 特性 | 初始化器、属性、nil 检查、BOOL 陷阱等 |
+| [[08-cocoa-patterns-Cocoa模式]] | Cocoa 模式 | 委托模式 |
+| [[09-objective-cpp-OC++.md]] | Objective-C++ | 混合语言编程风格 |
+| [[10-spacing-and-formatting格式化]] | 空格与格式 | 缩进、行长度、条件语句、表达式等格式化规则 |
+| [[11-style-exceptions风格例外]] | 风格例外 | NOLINT 标记与风格豁免 |

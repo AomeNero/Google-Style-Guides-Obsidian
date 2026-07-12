@@ -12,13 +12,13 @@ tags: [Google, Style Guide, Java, Navigation]
 
 | 文件 | 章节 | 描述 |
 |------|------|------|
-| [[01-introduction]] | 1. 简介 | 术语说明、指南说明 |
-| [[02-source-file-basics]] | 2. 源文件基础 | 文件名、文件编码、特殊字符 |
-| [[03-source-file-structure]] | 3. 源文件结构 | 版权信息、package 声明、import、类声明、模块声明 |
-| [[04-formatting]] | 4. 格式化 | 花括号、缩进、行宽、空白、特定构造格式 |
-| [[05-naming]] | 5. 命名规范 | 标识符命名规则、驼峰命名法 |
-| [[06-programming-practices]] | 6. 编程实践 | @Override、异常处理、静态成员、终结器 |
-| [[07-javadoc]] | 7. Javadoc | 格式化、摘要片段、使用场景 |
+| [[01-introduction简介]] | 1. 简介 | 术语说明、指南说明 |
+| [[02-source-file-basics源文件基础]] | 2. 源文件基础 | 文件名、文件编码、特殊字符 |
+| [[03-source-file-structure源文件结构]] | 3. 源文件结构 | 版权信息、package 声明、import、类声明、模块声明 |
+| [[04-formatting格式化]] | 4. 格式化 | 花括号、缩进、行宽、空白、特定构造格式 |
+| [[05-naming命名规范]] | 5. 命名规范 | 标识符命名规则、驼峰命名法 |
+| [[06-programming-practices编程实践]] | 6. 编程实践 | @Override、异常处理、静态成员、终结器 |
+| [[07-javadoc文档注释]] | 7. Javadoc | 格式化、摘要片段、使用场景 |
 
 ## 快速参考
 
