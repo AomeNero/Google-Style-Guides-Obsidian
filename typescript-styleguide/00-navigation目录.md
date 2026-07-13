@@ -1,7 +1,7 @@
 ---
 title: "TypeScript 风格指南导航"
 category: "TypeScript"
-tags: [Google, Style Guide, TypeScript, Navigation]
+tags: [Google, StyleGuide, TypeScript, Navigation]
 ---
 
 # Google TypeScript 风格指南
@@ -12,36 +12,36 @@ tags: [Google, Style Guide, TypeScript, Navigation]
 
 ### 基础部分
 
-- [[01-introduction|简介]]
-- [[02-source-file-basics|源文件基础]]
-- [[03-source-file-structure|源文件结构]]
+- [[01-introduction简介|简介]]
+- [[02-source-file-basics源文件基础|源文件基础]]
+- [[03-source-file-structure源文件结构|源文件结构]]
 
 ### 语言特性
 
-- [[04-language-features|语言特性（变量、数组、对象）]]
-- [[04b-classes-functions|类和函数]]
-- [[04c-this-literals-control|this、字面量与控制结构]]
-- [[04d-decorators-disallowed|装饰器与禁止的特性]]
+- [[04-language-features语言特性|语言特性（变量、数组、对象）]]
+- [[04b-classes-functions类与函数|类和函数]]
+- [[04c-this-literals-control控制结构|this、字面量与控制结构]]
+- [[04d-decorators-disallowed装饰器|装饰器与禁止的特性]]
 
 ### 命名规范
 
-- [[05-naming|命名]]
+- [[05-naming命名规范|命名]]
 
 ### 类型系统
 
-- [[06-type-system|类型系统]]
+- [[06-type-system类型系统|类型系统]]
 
 ### 工具链要求
 
-- [[07-toolchain-requirements|工具链要求]]
+- [[07-toolchain-requirements工具链|工具链要求]]
 
 ### 注释与文档
 
-- [[08-comments-documentation|注释与文档]]
+- [[08-comments-documentation注释与文档|注释与文档]]
 
 ### 策略
 
-- [[09-policies|策略]]
+- [[09-policies策略|策略]]
 
 ## 核心原则
 
